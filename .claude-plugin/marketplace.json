@@ -1,0 +1,17 @@
+{
+  "name": "monody-mcp",
+  "description": "Skills for Claude Code that work in a monody session: checks for the mix, kick against bass, loudness and notes, an arrangement map and sound design.",
+  "owner": {
+    "name": "monody",
+    "url": "https://monody.ai"
+  },
+  "plugins": [
+    {
+      "name": "monody",
+      "source": "./",
+      "description": "Six skills for Claude Code that work in a monody session over MCP: checks for the mix, kick against bass, loudness and notes, an arrangement map, and one that shapes synth sounds.",
+      "homepage": "https://monody.ai/skills",
+      "license": "MIT"
+    }
+  ]
+}
